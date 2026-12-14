@@ -1,0 +1,7 @@
+import random
+dado= random.randint(1, 100)
+print(dado)
+
+
+from random import randint
+dado=randint(1,100)
